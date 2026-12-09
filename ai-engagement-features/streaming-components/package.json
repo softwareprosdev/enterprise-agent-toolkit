@@ -38,7 +38,7 @@
     "cssnano": "^6.0.1",
     "eslint": "^8.39.0",
     "eslint-config-next": "^13.3.4",
-    "next": "^13.3.4",
+    "next": "^15.5.29",
     "postcss": "^8.4.23",
     "postcss-import": "^15.1.0",
     "release-it": "^15.10.2",
